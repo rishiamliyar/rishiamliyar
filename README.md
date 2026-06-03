@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Rishi 👋
 
-<!--
-**rishiamliyar/rishiamliyar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Sc. Data Science Student from Symbiosis university of applied sciences.
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- Data Analysis
+- Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Data Science
+- AI
+- Git & GitHub
+
+## Contact
+- LinkedIn: https://www.linkedin.com/in/rishi-amliyar-b85225365/
